@@ -31,10 +31,9 @@ checksum fails, stop and report it.
 
 ## Build and test
 
-<!-- Replace with the real commands for this implementation. -->
-
-The build and test commands, the verifier's entry point, and the toolchain version are decisions
-of this implementation and must be recorded in the implementation report (`AGENT_BRIEF.md` §9–§10).
+- Verifier entry point: `./src/pap` or `python3 src/pap`.
+- Run tests: `python3 -m unittest tests.test_pap`
+- Verify snapshot: `python3 tools/verify_snapshot.py`
 
 ## Ground rules
 
