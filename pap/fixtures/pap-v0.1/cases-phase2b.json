@@ -1,0 +1,285 @@
+{
+  "caseSetVersion": "2b.1",
+  "phase": "2b",
+  "normativeStatus": "experiment-scope; cases.json remains the normative §12 corpus and no case below is new or renumbered",
+  "basis": {
+    "rfc": "docs/architecture/portable-assurance-package-rfc.md §8.1–§8.7",
+    "odr": "docs/decisions/ODR-PAP-009-phase-2b-conformance-profile.md",
+    "trigger": "docs/decisions/ODR-PAP-007-pap-verifier-packaging.md T1",
+    "casesJson": {
+      "path": "pap/fixtures/pap-v0.1/cases.json",
+      "sha256": "1295eb83d76b847d25e9e88a036d69a70e4d3f80fb5d959e2b72e01d4c4236aa"
+    },
+    "observedWith": "reference verifier at contract-builder 5765c76, --now 2026-11-02T00:00:00Z, each fixture's own policy"
+  },
+  "requiredChecks": [
+    "pap.check.digest-integrity/1",
+    "pap.check.source-quote/1",
+    "pap.check.relation-consistency/1"
+  ],
+  "cases": [
+    {
+      "caseId": "F01-unchanged",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F01-unchanged",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F02-artifact-byte",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F02-artifact-byte",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F03-source-byte",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F03-source-byte",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F04-input-byte",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F04-input-byte",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F20-producer-mismatch",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F20-producer-mismatch",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F71-integrity-claim-mismatch",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F05-quote-span",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F05-quote-span",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F73-check-span-out-of-range",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F74-claim-binding-duplicate",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F44-no-provenance",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F44-no-provenance",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F06-relation-edge",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F06-relation-edge",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F75-claim-duplicate-entity",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F76-claim-relation-unknown",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F77-claim-relation-kind-mismatch",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F78-claim-inverse-missing",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F79-claim-inverse-kind-mismatch",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    },
+    {
+      "caseId": "F45-no-relations",
+      "profile": "checkRecords",
+      "fixture": "pap/fixtures/pap-v0.1/F45-no-relations",
+      "command": [
+        "verify",
+        ".",
+        "--trust-policy",
+        "../trust-policy/unsigned-valid.json",
+        "--format",
+        "json",
+        "--now",
+        "2026-11-02T00:00:00Z"
+      ]
+    }
+  ],
+  "expectWithheld": true,
+  "expectWithheldReason": "The `expect` block and every summary that restates it (comparedByCase, notCompared, checkFamily, summary) are the harness owner's oracle and are withheld from the implementation session: an implementation that reads them tunes to expected outcomes instead of implementing the checks from the RFC. Only `caseId`, `profile`, `fixture` and `command` are supplied. Expected outcomes are compared by the harness owner after the reports exist.",
+  "caseInputFields": [
+    "caseId",
+    "profile",
+    "fixture",
+    "command"
+  ]
+}

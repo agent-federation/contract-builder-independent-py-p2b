@@ -1,0 +1,803 @@
+{
+  "format": "pap-independent-snapshot",
+  "pap_version": "0.1",
+  "source": {
+    "repository": "agent-federation/contract-builder",
+    "commit": "d04c21edccbc4da0b185e9e503269d63b9b3f9d3"
+  },
+  "files": [
+    {
+      "path": "docs/architecture/portable-assurance-package-rfc.md",
+      "size": 420753,
+      "sha256": "74164c2681d69be821bd82cfb85943c314ae253edd99b47d805ba3346f836100"
+    },
+    {
+      "path": "docs/decisions/ODR-PAP-009-phase-2b-conformance-profile.md",
+      "size": 15141,
+      "sha256": "81e7945aee6b0b9e9f57845b2d336a374af7de38bc6f2e7664afe5218b2e2674"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F01-unchanged/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F01-unchanged/assurance-package.json",
+      "size": 2332,
+      "sha256": "6fbea7f3c2604187ca5530fa0bf8865ecf959d012f608dd603ecb946007ea0e6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F01-unchanged/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F01-unchanged/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F01-unchanged/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F01-unchanged/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F01-unchanged/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F02-artifact-byte/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "cc19875322ee8e737afb931c76928a6d71a59ca33fa63e055aa36f037ba03497"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F02-artifact-byte/assurance-package.json",
+      "size": 2332,
+      "sha256": "6fbea7f3c2604187ca5530fa0bf8865ecf959d012f608dd603ecb946007ea0e6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F02-artifact-byte/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F02-artifact-byte/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F02-artifact-byte/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F02-artifact-byte/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F02-artifact-byte/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F03-source-byte/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F03-source-byte/assurance-package.json",
+      "size": 2332,
+      "sha256": "6fbea7f3c2604187ca5530fa0bf8865ecf959d012f608dd603ecb946007ea0e6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F03-source-byte/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F03-source-byte/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F03-source-byte/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F03-source-byte/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F03-source-byte/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "237e2f9cb1beb1cd9032671e6155c9674b426780cf422870c53f859fd7c351e7"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F04-input-byte/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F04-input-byte/assurance-package.json",
+      "size": 2332,
+      "sha256": "6fbea7f3c2604187ca5530fa0bf8865ecf959d012f608dd603ecb946007ea0e6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F04-input-byte/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F04-input-byte/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F04-input-byte/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F04-input-byte/inputs/project.yml",
+      "size": 49,
+      "sha256": "fbc9b2a76b3d4257a98f6a9350573caa9606b9839610e5c066d192b0e7aa67d2"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F04-input-byte/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F05-quote-span/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F05-quote-span/assurance-package.json",
+      "size": 2408,
+      "sha256": "be044fefbf5cf5ffbd9ebb093e1373a3a37a33152a0612487d6b24e07fbcfe0b"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F05-quote-span/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F05-quote-span/claims/provenance.json",
+      "size": 282,
+      "sha256": "82101582751663da1ca8b19853ea1f9bcbd44a77da093ddd4d10a2d51ede1a38"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F05-quote-span/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F05-quote-span/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F05-quote-span/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F06-relation-edge/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F06-relation-edge/assurance-package.json",
+      "size": 2408,
+      "sha256": "7ba827b21da123e3a10f35659c9fce212e11297452403160cc4e4deba34f8945"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F06-relation-edge/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F06-relation-edge/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F06-relation-edge/claims/relations.json",
+      "size": 381,
+      "sha256": "b4c0f8dd8395f452df564959f29477144fe0f02f875542147a71af1665da5a4a"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F06-relation-edge/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F06-relation-edge/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F20-producer-mismatch/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "cc19875322ee8e737afb931c76928a6d71a59ca33fa63e055aa36f037ba03497"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F20-producer-mismatch/assurance-package.json",
+      "size": 2332,
+      "sha256": "6fbea7f3c2604187ca5530fa0bf8865ecf959d012f608dd603ecb946007ea0e6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F20-producer-mismatch/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F20-producer-mismatch/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F20-producer-mismatch/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F20-producer-mismatch/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F20-producer-mismatch/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F44-no-provenance/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F44-no-provenance/assurance-package.json",
+      "size": 2251,
+      "sha256": "41ac2ae50a9a7e5a1b4a9b556dee13d12921939400beb0ca2adbacbf9961f33d"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F44-no-provenance/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F44-no-provenance/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F44-no-provenance/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F44-no-provenance/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F45-no-relations/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F45-no-relations/assurance-package.json",
+      "size": 2253,
+      "sha256": "3c65cbddf1661d18a3a56af60010bc687ace2469dd109e2832f2e51e2d488114"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F45-no-relations/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F45-no-relations/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F45-no-relations/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F45-no-relations/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch/assurance-package.json",
+      "size": 2332,
+      "sha256": "6fbea7f3c2604187ca5530fa0bf8865ecf959d012f608dd603ecb946007ea0e6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch/claims/producer-report.json",
+      "size": 654,
+      "sha256": "6f2cde7ad5261838416f3fd3814cb65c04f90f099eef4502aa128683d8aafb35"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F71-integrity-claim-mismatch/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range/assurance-package.json",
+      "size": 2408,
+      "sha256": "f85c71f5d039c16edb46fd86d7892a789bb7c945c37eca77a806a403c64076ed"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range/claims/producer-report.json",
+      "size": 654,
+      "sha256": "271ed72d95708adb7074fcf93421f5393a4774e8dccb66ac87a86f18a43073ce"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range/claims/provenance.json",
+      "size": 285,
+      "sha256": "bdfca263b6b8909f50a5cf889fcbb6609c2abd29e41567055699478e854b7592"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F73-check-span-out-of-range/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate/assurance-package.json",
+      "size": 2408,
+      "sha256": "4225dcbf719f593a56b6e3e9644f1aa9a3a8fb250105d7d2459201cabd0474ff"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate/claims/producer-report.json",
+      "size": 654,
+      "sha256": "271ed72d95708adb7074fcf93421f5393a4774e8dccb66ac87a86f18a43073ce"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate/claims/provenance.json",
+      "size": 525,
+      "sha256": "29d904d14a3b151578585a4fe043684534ca4fcc83f5b956d5df0560303ec1d2"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F74-claim-binding-duplicate/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity/assurance-package.json",
+      "size": 2408,
+      "sha256": "d7d3db838e3564f7a5bfd316698c445999cc77defee40541fdc7e699aa5d2577"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity/claims/relations.json",
+      "size": 457,
+      "sha256": "2bf67d7eec11aa68b3b7c3b03a8411ae4f27af9cf1c2dbbc332a3df87001eb1e"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F75-claim-duplicate-entity/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown/assurance-package.json",
+      "size": 2408,
+      "sha256": "93e38eb0e6fcef5014cb7e1bb96aa5b67d8fdd4535b7997f7483ccbec75ec863"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown/claims/relations.json",
+      "size": 485,
+      "sha256": "e56aaff479d0b0d5614c4cb8f19b52ffe4e518414eebd14b887d73ec35a84eee"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F76-claim-relation-unknown/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch/assurance-package.json",
+      "size": 2408,
+      "sha256": "8caefea42f6f6edf8b92dc7ecddfaf7a64860538d7192ecf0dcaeeb6e1ca94b0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch/claims/relations.json",
+      "size": 416,
+      "sha256": "1611dfb905ac76cc87bd6ef7bad1b0fb9d3ceb8afbbef2b51f870f1b1e27a5fe"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F77-claim-relation-kind-mismatch/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing/assurance-package.json",
+      "size": 2408,
+      "sha256": "52c7c566915c2bb00eec0a619f8a816aa0c94dd3575ceddd58e6caa4fe4ca142"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing/claims/relations.json",
+      "size": 503,
+      "sha256": "fb70b4ef4adda9d0eb5d6966c09fc901741b0745a2d621489116c22d64e7cab0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F78-claim-inverse-missing/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch/assurance-package.json",
+      "size": 2408,
+      "sha256": "1727c675668c21e388aaa2655ddf5acaa39ba993aa95543a44b08c4cbe1d89f9"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch/claims/relations.json",
+      "size": 588,
+      "sha256": "41f4584bace7b053bb8d231933ab1c46a9d72b4bbe23ee6fdfbb1c3a72284254"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/base/artifacts/ACME-SUPPLIER.draft.md",
+      "size": 80,
+      "sha256": "e7f0e9c305af7f1cfe6d550881e3aff095644697c168e82b473e41fee97e0347"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/base/assurance-package.json",
+      "size": 2332,
+      "sha256": "6fbea7f3c2604187ca5530fa0bf8865ecf959d012f608dd603ecb946007ea0e6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/base/claims/producer-report.json",
+      "size": 654,
+      "sha256": "5c1bf736366d20332f5a7da5944c06ca4158ef8b3a8b606c79f1d32db86ed0c0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/base/claims/provenance.json",
+      "size": 282,
+      "sha256": "7095150d40757a080943b72217c515dedb6a31fad62d5e287b0eefcfcf3cefbf"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/base/claims/relations.json",
+      "size": 419,
+      "sha256": "07b9d51b8054ba4fccce875843abe719ea18843d822050485d658a3b00a62d2f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/base/inputs/project.yml",
+      "size": 49,
+      "sha256": "d214619d8a19cd28df83497fb1252a9c7e392cfd1725819f1472edf487140db1"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/base/sources/acme-policy.md",
+      "size": 127,
+      "sha256": "0ee2186aefd71928e6dcdddc8557734411cc6228fef31b2be82a7aaf7fa6c72f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/cases.json",
+      "size": 58032,
+      "sha256": "1295eb83d76b847d25e9e88a036d69a70e4d3f80fb5d959e2b72e01d4c4236aa"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/checker-unknown.json",
+      "size": 742,
+      "sha256": "4fc27bb20e416ec57ee18ac64b5aa048ea435b8fd649e911fb338a48288453cd"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/expired.json",
+      "size": 1115,
+      "sha256": "9be6f1dac92289d9fe4e55cffb2414d7a50f370a0cecbd61a1dfab5f7fb2c852"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/invalid.json",
+      "size": 523,
+      "sha256": "fda16d53ebdb2bea56f24c57969c5b548ff2a1a4a2192e8c7ffb664fb118f89b"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/lowered-limits.json",
+      "size": 586,
+      "sha256": "5c2597c6ce6597e0f05f5784dd91b29dd03dce975f81f00198e9b8ff4dd895b6"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/not-authorized-role.json",
+      "size": 1066,
+      "sha256": "4584ed2c3d6f4d2fd881e439f8a90f1967bf69633676428a3ec42a74d81264da"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/not-yet-valid.json",
+      "size": 554,
+      "sha256": "81781dfaf65feff461a426cfe74a04498c1d85ef0afd9eced255d6bb77a1183d"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/package-not-allowed.json",
+      "size": 991,
+      "sha256": "30a3e9e6f1e3ed9d1695f9d02e682ba54c80ba01b77161ad094cbd7fa4da2f81"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/profile-pinned.json",
+      "size": 630,
+      "sha256": "663a41b3daa2ed0c777b99209b0dbea7ff9bffb1fa3c524c800212c9cd71dba4"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/profile-untrusted.json",
+      "size": 725,
+      "sha256": "87d9a20f8c6670014f8910d6033ed29ecc82d9ab1749fb9cab657cf01395d4a4"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/relations-only-lowered.json",
+      "size": 496,
+      "sha256": "1c961966faf42db898d714f9bdfa0b3b9757f74bda3966aa3a254b5222924c5b"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/review-required.json",
+      "size": 849,
+      "sha256": "64f88e8aa8fd661be5720c658c2955153edb77234359cf0d572a2399b0a80e8d"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/review-underdeclared.json",
+      "size": 815,
+      "sha256": "e350ff39d6aef5605fd519919b9b710b368ac77517535a7b55ad8674593f9e68"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/signature-envelope-count.json",
+      "size": 1109,
+      "sha256": "ab6ced623a64ec5b2f1c931fd0c7b4a5348c22992b4087fa539bc3c862b65f6b"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/signature-optional.json",
+      "size": 1056,
+      "sha256": "8cadc91b99c2bbb320cc078171708c6ea1e4091c0bff74a87508e65528a2e2d3"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/signature-quorum-two-underdeclared.json",
+      "size": 1365,
+      "sha256": "d30a7fb0fc4643856cc547d4b1d94ced9e253449acb6e5d484da309f2f18dfc2"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/signature-required-underdeclared.json",
+      "size": 1072,
+      "sha256": "d780879966b32e245cabd3e0062129c7a3691dd093ea494acd4f1344990da2b0"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/signature-required.json",
+      "size": 1117,
+      "sha256": "fa3807bb70fd8ce4e6bcf8d3f67b0fa0defcb806f756d04c03fb373898c7321c"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/strict-enum.json",
+      "size": 595,
+      "sha256": "963c50d441da118134105d841db04b6ee569a85aabe6c8f9b62412137d5c4698"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/unknown-signer.json",
+      "size": 1069,
+      "sha256": "a80221c307147000c195d246d58ddb7717dd0d2d9eda6f35f8aee9809dd9628f"
+    },
+    {
+      "path": "pap/fixtures/pap-v0.1/trust-policy/unsigned-valid.json",
+      "size": 549,
+      "sha256": "3925e9979d558d3f10ec60a77b41dbea9eaf56e0294e8efbc10578046bc20cae"
+    },
+    {
+      "path": "pap/schemas/check-record.schema.json",
+      "size": 8288,
+      "sha256": "e1d95707899db4ccb1fb0e198ba7e077edb0d752c4c61a267a9b7f73f60c69b7"
+    },
+    {
+      "path": "pap/schemas/claims-producer-report.schema.json",
+      "size": 2264,
+      "sha256": "7fd4b94fa5dd947b4e0ca1279a37eff297001cb1f44879b9a766a6aae2c8ff5c"
+    },
+    {
+      "path": "pap/schemas/claims-provenance.schema.json",
+      "size": 2023,
+      "sha256": "5b371fcd26b532db4e5999705d6067e18659ba3664f065c5c387a5538bcbba8a"
+    },
+    {
+      "path": "pap/schemas/claims-relations.schema.json",
+      "size": 2154,
+      "sha256": "476fd5bb55c7ed37a28e69524bf6af97978df238803dc59d348d95ffca41d785"
+    },
+    {
+      "path": "pap/schemas/claims-reviews.schema.json",
+      "size": 2558,
+      "sha256": "e7ae5a394a7e01170ee912fe1693ad0c12b9af5a79ae50da39213f5ba7aba417"
+    },
+    {
+      "path": "pap/schemas/explanation.schema.json",
+      "size": 1235,
+      "sha256": "6ab1cab310fbf5f39a44c708f17314706aa4aa5c21e5b045ea41f85ab872f384"
+    },
+    {
+      "path": "pap/schemas/inspection.schema.json",
+      "size": 3828,
+      "sha256": "af1858e243d3c086c6649524dc67ca4ad6d9b6c711f0b8a5df4f70324478f08b"
+    },
+    {
+      "path": "pap/schemas/manifest.schema.json",
+      "size": 9633,
+      "sha256": "9d28e0e7faad2fd9c3ba3788237513bdb873c3f0f3bbd1a6ab9f0e9562a8fa26"
+    },
+    {
+      "path": "pap/schemas/trust-policy.schema.json",
+      "size": 8569,
+      "sha256": "be70c90261318703823523995837d21f8d97c189030334b8fd939ce65fa6e949"
+    },
+    {
+      "path": "pap/schemas/verification-report.schema.json",
+      "size": 17206,
+      "sha256": "c3fe36da46fa2f75b74d3deea405bf4c80eebcfb281116e2dcdaa54bde01bc99"
+    }
+  ],
+  "bundle_local": [
+    {
+      "path": "pap/fixtures/pap-v0.1/cases-phase2b.json",
+      "size": 7672,
+      "sha256": "05396c864e9c573b144003ba501e2e308ffddd96a46f620340d76ff31d04b05a",
+      "origin": "bundle-local"
+    }
+  ]
+}
