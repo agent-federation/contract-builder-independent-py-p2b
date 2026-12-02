@@ -1,0 +1,328 @@
+{
+  "reportVersion": "0.1",
+  "verifier": {
+    "id": "pap.verifier.independent-py",
+    "version": "0.1.0",
+    "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650",
+    "checkerIdentities": [
+      "sha256:71b0e71d946586add8b2e62875a19d44a8a5a78933de26af6e19c8081e99e82e"
+    ]
+  },
+  "package": {
+    "identity": "sha256:4128eeaf504044de9d10f14fbe37b5caf6419e65cc8d377a06dc79050b6958f1",
+    "papVersion": "0.1",
+    "path": "/workspace/contract-builder-independent-py-p2b/pap/fixtures/pap-v0.1/F73-check-span-out-of-range"
+  },
+  "policy": {
+    "id": "policy-acme-unsigned-2026-11",
+    "digest": "sha256:fa541b45599ed0e034da4faa42ea47ffc64377a7c336b97a83f1fae38f1d860f",
+    "state": "FRESH",
+    "path": "/workspace/contract-builder-independent-py-p2b/pap/fixtures/pap-v0.1/trust-policy/unsigned-valid.json"
+  },
+  "evaluatedAt": "2026-11-02T00:00:00Z",
+  "identities": {
+    "packageIdentity": "sha256:4128eeaf504044de9d10f14fbe37b5caf6419e65cc8d377a06dc79050b6958f1",
+    "artifacts": [
+      {
+        "id": "artifact:acme-supplier",
+        "declared": "sha256:5f521a6b5bedacdf8d3536f8fb509bef6e829bfb537b1ec818cb38a8e1a2dd51",
+        "computed": "sha256:5f521a6b5bedacdf8d3536f8fb509bef6e829bfb537b1ec818cb38a8e1a2dd51"
+      }
+    ],
+    "sources": [
+      {
+        "id": "SRC-ACME-POLICY",
+        "declared": "sha256:d7a4ee24615f562232172021f3c992fa1a5aed7a2ae9c128446101ed8f46eecd",
+        "computed": "sha256:d7a4ee24615f562232172021f3c992fa1a5aed7a2ae9c128446101ed8f46eecd"
+      }
+    ],
+    "normalizedInputDigest": "sha256:fccf755793cf1a1b7982631c201282669924cdcf9d6b171bdff26513fc64d80b",
+    "extensionClosureDigest": null,
+    "checkerIdentity": "sha256:71b0e71d946586add8b2e62875a19d44a8a5a78933de26af6e19c8081e99e82e",
+    "verificationRecordIdentity": "sha256:46b3de4ac87b9a8571503eb7d6946ef53d3c2f17cd442f2ad82f4dec5fd53402"
+  },
+  "dimensions": {
+    "integrity": {
+      "package": "PASS",
+      "artifacts": "PASS"
+    },
+    "sources": {
+      "integrity": "PASS",
+      "availability": "PASS"
+    },
+    "signature": {
+      "validity": "NOT_APPLICABLE"
+    },
+    "trust": {
+      "signerIdentity": "NOT_APPLICABLE",
+      "policyDecision": "NOT_EVALUATED",
+      "checkerRecognition": "NOT_EVALUATED",
+      "profileRecognition": "NOT_EVALUATED"
+    },
+    "checks": {
+      "results": [
+        {
+          "checkId": "pap.check.digest-integrity/1",
+          "outcome": "PASS",
+          "required": true
+        },
+        {
+          "checkId": "pap.check.source-quote/1",
+          "outcome": "FAIL",
+          "required": true
+        },
+        {
+          "checkId": "pap.check.relation-consistency/1",
+          "outcome": "PASS",
+          "required": true
+        }
+      ]
+    },
+    "humanReview": {
+      "status": "NOT_APPLICABLE"
+    },
+    "semanticTruth": "NOT_EVALUATED",
+    "legalEnforceability": "NOT_EVALUATED"
+  },
+  "checks": [
+    {
+      "checkId": "pap.check.digest-integrity/1",
+      "checkVersion": "1",
+      "subjectDigests": {
+        "package": "sha256:4128eeaf504044de9d10f14fbe37b5caf6419e65cc8d377a06dc79050b6958f1",
+        "artifacts": [
+          {
+            "id": "artifact:acme-supplier",
+            "digest": "sha256:5f521a6b5bedacdf8d3536f8fb509bef6e829bfb537b1ec818cb38a8e1a2dd51"
+          }
+        ],
+        "sources": [
+          {
+            "id": "SRC-ACME-POLICY",
+            "digest": "sha256:d7a4ee24615f562232172021f3c992fa1a5aed7a2ae9c128446101ed8f46eecd"
+          }
+        ],
+        "inputs": [
+          {
+            "id": "input:project",
+            "digest": "sha256:2da40818408dec8fe7d63c86cb8e67fbc624c743a7d81b02535f318b80cb08ff"
+          }
+        ],
+        "claims": [
+          {
+            "kind": "provenance",
+            "digest": "sha256:228522027329f81a7430b2db4c66a67ad32c2875d9a35d3ef1a0366b7e7e0794"
+          },
+          {
+            "kind": "relations",
+            "digest": "sha256:992cd64e230f2480a88ab7128d802796abfbd44605809ba52cb16828559f83ab"
+          },
+          {
+            "kind": "producerReport",
+            "digest": "sha256:d62715e03d626cdee237972b2f75a36ff55da8b209c86030e7c2026a0e36ec41"
+          }
+        ]
+      },
+      "scope": {
+        "artifacts": [
+          "artifact:acme-supplier"
+        ],
+        "sources": [
+          "SRC-ACME-POLICY"
+        ]
+      },
+      "checker": {
+        "id": "pap.verifier.independent-py",
+        "version": "0.1.0",
+        "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650"
+      },
+      "outcome": "PASS",
+      "witnesses": [
+        {
+          "type": "recomputed-digest",
+          "subject": {
+            "kind": "artifact",
+            "id": "artifact:acme-supplier"
+          },
+          "algorithm": "sha256",
+          "declared": "sha256:5f521a6b5bedacdf8d3536f8fb509bef6e829bfb537b1ec818cb38a8e1a2dd51",
+          "computed": "sha256:5f521a6b5bedacdf8d3536f8fb509bef6e829bfb537b1ec818cb38a8e1a2dd51"
+        },
+        {
+          "type": "recomputed-digest",
+          "subject": {
+            "kind": "source",
+            "id": "SRC-ACME-POLICY"
+          },
+          "algorithm": "sha256",
+          "declared": "sha256:d7a4ee24615f562232172021f3c992fa1a5aed7a2ae9c128446101ed8f46eecd",
+          "computed": "sha256:d7a4ee24615f562232172021f3c992fa1a5aed7a2ae9c128446101ed8f46eecd"
+        },
+        {
+          "type": "recomputed-digest",
+          "subject": {
+            "kind": "input",
+            "id": "input:project"
+          },
+          "algorithm": "sha256",
+          "declared": "sha256:2da40818408dec8fe7d63c86cb8e67fbc624c743a7d81b02535f318b80cb08ff",
+          "computed": "sha256:2da40818408dec8fe7d63c86cb8e67fbc624c743a7d81b02535f318b80cb08ff"
+        },
+        {
+          "type": "recomputed-digest",
+          "subject": {
+            "kind": "claim",
+            "id": "provenance"
+          },
+          "algorithm": "sha256",
+          "declared": "sha256:228522027329f81a7430b2db4c66a67ad32c2875d9a35d3ef1a0366b7e7e0794",
+          "computed": "sha256:228522027329f81a7430b2db4c66a67ad32c2875d9a35d3ef1a0366b7e7e0794"
+        },
+        {
+          "type": "recomputed-digest",
+          "subject": {
+            "kind": "claim",
+            "id": "relations"
+          },
+          "algorithm": "sha256",
+          "declared": "sha256:992cd64e230f2480a88ab7128d802796abfbd44605809ba52cb16828559f83ab",
+          "computed": "sha256:992cd64e230f2480a88ab7128d802796abfbd44605809ba52cb16828559f83ab"
+        },
+        {
+          "type": "recomputed-digest",
+          "subject": {
+            "kind": "claim",
+            "id": "producerReport"
+          },
+          "algorithm": "sha256",
+          "declared": "sha256:d62715e03d626cdee237972b2f75a36ff55da8b209c86030e7c2026a0e36ec41",
+          "computed": "sha256:d62715e03d626cdee237972b2f75a36ff55da8b209c86030e7c2026a0e36ec41"
+        }
+      ],
+      "diagnostics": []
+    },
+    {
+      "checkId": "pap.check.source-quote/1",
+      "checkVersion": "1",
+      "subjectDigests": {
+        "package": "sha256:4128eeaf504044de9d10f14fbe37b5caf6419e65cc8d377a06dc79050b6958f1",
+        "sources": [
+          {
+            "id": "SRC-ACME-POLICY",
+            "digest": "sha256:d7a4ee24615f562232172021f3c992fa1a5aed7a2ae9c128446101ed8f46eecd"
+          }
+        ],
+        "claims": [
+          {
+            "kind": "provenance",
+            "digest": "sha256:228522027329f81a7430b2db4c66a67ad32c2875d9a35d3ef1a0366b7e7e0794"
+          }
+        ]
+      },
+      "scope": {
+        "sources": [
+          "SRC-ACME-POLICY"
+        ],
+        "bindings": 1,
+        "evaluated": 1,
+        "unavailable": 0
+      },
+      "checker": {
+        "id": "pap.verifier.independent-py",
+        "version": "0.1.0",
+        "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650"
+      },
+      "outcome": "FAIL",
+      "witnesses": [],
+      "diagnostics": [
+        {
+          "code": "pap.check.failed",
+          "severity": "error",
+          "message": "source quote failed"
+        }
+      ]
+    },
+    {
+      "checkId": "pap.check.relation-consistency/1",
+      "checkVersion": "1",
+      "subjectDigests": {
+        "package": "sha256:4128eeaf504044de9d10f14fbe37b5caf6419e65cc8d377a06dc79050b6958f1",
+        "claims": [
+          {
+            "kind": "relations",
+            "digest": "sha256:992cd64e230f2480a88ab7128d802796abfbd44605809ba52cb16828559f83ab"
+          }
+        ]
+      },
+      "scope": {
+        "entities": 2,
+        "edges": 2
+      },
+      "checker": {
+        "id": "pap.verifier.independent-py",
+        "version": "0.1.0",
+        "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650"
+      },
+      "outcome": "PASS",
+      "witnesses": [
+        {
+          "type": "relation-violation-list",
+          "violations": []
+        }
+      ],
+      "diagnostics": []
+    }
+  ],
+  "coverage": {
+    "requiredChecks": [
+      "pap.check.digest-integrity/1",
+      "pap.check.source-quote/1",
+      "pap.check.relation-consistency/1"
+    ],
+    "checksEvaluated": 3,
+    "checksPassed": 2,
+    "checksFailed": 1,
+    "checksUnsupported": 0,
+    "checksNotEvaluated": 0,
+    "requiredDimensions": [
+      "integrity",
+      "sources",
+      "checks"
+    ],
+    "dimensionsEvaluated": 3,
+    "full": true
+  },
+  "limitations": [
+    {
+      "code": "pap.check.failed",
+      "detail": "pap.check.source-quote/1"
+    }
+  ],
+  "verdict": "FAIL",
+  "diagnostics": [
+    {
+      "code": "pap.check.failed",
+      "severity": "error",
+      "scope": "pap.check.source-quote/1",
+      "message": "check failed"
+    }
+  ],
+  "producerClaims": {
+    "present": true,
+    "trusted": false,
+    "comparison": [
+      {
+        "checkId": "pap.check.digest-integrity/1",
+        "claimed": "PASS",
+        "independentOutcome": "PASS",
+        "relation": "AGREES"
+      },
+      {
+        "checkId": "pap.check.source-quote/1",
+        "claimed": "FAIL",
+        "independentOutcome": "FAIL",
+        "relation": "AGREES"
+      }
+    ]
+  }
+}
