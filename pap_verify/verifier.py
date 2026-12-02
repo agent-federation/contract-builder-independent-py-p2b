@@ -1016,8 +1016,6 @@ class Verifier:
                 any_unavailable = True
                 continue
             # source available
-            any_evaluated = True
-            evaluated += 1
             start = b.get("locator", {}).get("start", 0)
             end = b.get("locator", {}).get("end", 0)
             src_len = len(src_bytes)
@@ -1027,6 +1025,12 @@ class Verifier:
                 # no span
                 diag_list = getattr(self, "_sq_diags", [])
                 continue
+            # F73 repair: a binding counts as evaluated only when it produces a
+            # source-span. RFC 8.5 step 4: a binding whose range fails step 2 emits no
+            # span; the 8.2 evidence table asks for one source-span per evaluated
+            # binding. The reference reports evaluated: 0 for F73.
+            any_evaluated = True
+            evaluated += 1
             extracted = src_bytes[start:end]
             quote_digest_declared = b.get("quote", {}).get("digest")
             extracted_digest = H("pap.quote.v1", extracted)
