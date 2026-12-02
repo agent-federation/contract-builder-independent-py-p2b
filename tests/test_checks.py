@@ -1,6 +1,6 @@
 import json, os, subprocess, unittest
 
-BASE = "/workspace/contract-builder-independent-py-p2b"
+BASE = __import__("os").environ.get("PAP_BASE", "/workspace/contract-builder-independent-py-p2b")
 VERIFIER = os.path.join(BASE, "pap-verify")
 
 def run_case(case_dir):

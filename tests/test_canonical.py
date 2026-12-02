@@ -1,5 +1,8 @@
 import hashlib
+import os
 import unittest
+
+BASE = os.environ.get("PAP_BASE", "/workspace/contract-builder-independent-py-p2b")
 from pap_verify.canonical import H, jcs, parse_json_strict
 
 class TestCanonical(unittest.TestCase):
@@ -61,11 +64,11 @@ class TestCanonical(unittest.TestCase):
     def test_package_identity_e1(self):
         import json
         from pap_verify.canonical import jcs, H, parse_json_strict
-        m = json.load(open('/workspace/contract-builder-independent-py-p2b/pap/fixtures/pap-v0.1/F01-unchanged/assurance-package.json'))
+        m = json.load(open(BASE + '/pap/fixtures/pap-v0.1/F01-unchanged/assurance-package.json'))
         # re-parse strict from file to preserve? json.load okay. Compute identity from parsed object.
         # Need canonical bytes match E.1? We'll just check digest.
         # Re-read raw and parse strict
-        raw = open('/workspace/contract-builder-independent-py-p2b/pap/fixtures/pap-v0.1/F01-unchanged/assurance-package.json').read()
+        raw = open(BASE + '/pap/fixtures/pap-v0.1/F01-unchanged/assurance-package.json').read()
         obj = parse_json_strict(raw)
         ident = H('pap.package.v1', jcs(obj).encode('utf-8'))
         self.assertEqual(ident, 'sha256:77a8d1d0882428efdfa5bfc38faa1ff7ba772aff9373b9e6135a8bb744119020')
