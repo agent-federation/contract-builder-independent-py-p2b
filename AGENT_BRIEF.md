@@ -315,7 +315,38 @@ source-quote check depends on.
 Do not assume a third-party JCS or hashing library is conformant because it advertises support;
 validate it against the vectors.
 
-### 7.3 Determinism test
+### 7.3 Checker identity: Appendix E.3 and the closure self-check
+
+Your verifier must name itself, and that identity must be derived from your code rather than
+declared by hand (RFC §5.8):
+
+```text
+implementationDigest = extensionClosureDigest(kind: "checker", id, version, files, dependencies)
+checkerIdentity      = H("pap.checker.identity.v1", JCS({id, version, implementationDigest}))
+```
+
+**Appendix E.3 is normative and must reproduce exactly.** Build the closure described in E.3
+(`pap.verifier.reference` 0.1.0, two files, one pinned dependency) through your own
+`extensionClosureDigest` and assert both expected constants. If your values differ, your framing is
+wrong, not the vector.
+
+RFC §5.8 and Appendix H state what a closure records — kind/id/version, sorted file records, sorted
+dependency records — and §5.2 states the length-prefixed framing and the domain
+`pap.extension.closure.v1`. They do not spell out every byte of the record envelope; deriving it so
+that E.3 reproduces is part of the work. If you cannot make E.3 reproduce, say so in the ambiguity
+register with what you tried — a constant placeholder is **not** an acceptable stand-in (REP-01,
+D-P2A-1), and it fails the acceptance conditions below.
+
+**Two-way self-check.** Demonstrate both directions and record them:
+
+- changing one byte of a file that is **inside** your checker closure MUST change
+  `implementationDigest`;
+- changing a file **outside** the closure MUST NOT change it.
+
+Record `path`, `beforeDigest`, `afterDigest`, `changed`, `command` for one included and one
+excluded file. These are checked mechanically after the run.
+
+### 7.4 Determinism test
 
 Run each of the 17 cases twice and assert byte-identical reports after path normalization.
 
@@ -353,6 +384,11 @@ The completed Phase 2b implementation must contain:
    tested; not implemented because outside Phase 2b; blocked by specification ambiguity; not
    evaluated.
 10. Final commit SHA and clean working-tree evidence.
+11. `CHECKER_IDENTITY.md` — your `verifier.id`, `verifier.version`, `implementationDigest`,
+    `checkerIdentity`, the exact `--version`/`--print-identity` command that emits them, and the
+    Appendix E.3 result (both constants, pass or fail).
+12. `SELF_CHECK.md` — the two-way closure check of §7.3 with real before/after digests and the
+    command that reproduces it.
 
 Do not report a requirement as passing merely because a corresponding function exists.
 
@@ -400,7 +436,9 @@ Phase 2b is complete only when:
 - the three required checks are implemented and evaluate on every case of §5;
 - the reports are Appendix C valid and each check record is Appendix D.5 valid against the
   supplied schemas;
-- applicable Appendix E vectors pass;
+- applicable Appendix E vectors pass, including the Appendix E.3 checker-identity constants;
+- `implementationDigest` is a real closure of your own sources, not a constant, and both directions
+  of the self-check are recorded;
 - two runs of a case are byte-identical after path normalization;
 - no required unevaluated check can yield a false `PASS`;
 - independent tests are reproducible;
