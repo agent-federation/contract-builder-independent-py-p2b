@@ -3,21 +3,21 @@
   "verifier": {
     "id": "pap.verifier.independent-py",
     "version": "0.1.0",
-    "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650",
+    "implementationDigest": "sha256:3c37bca4df23cd59c8d5b05eb0da922f71ca5d6e4128b9ddd68534cd8eccdece",
     "checkerIdentities": [
-      "sha256:71b0e71d946586add8b2e62875a19d44a8a5a78933de26af6e19c8081e99e82e"
+      "sha256:5caa93b64a6a4e5b0e677d77e30e2a9b1124aa4a2d9a7ae9078f73a3db806ccf"
     ]
   },
   "package": {
     "identity": "sha256:a05be7b41eb2949e7cb7deac7d17b54eb1785afa0fdabbedbedd4d328b8e8b26",
     "papVersion": "0.1",
-    "path": "/workspace/contract-builder-independent-py-p2b/pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch"
+    "path": "/tmp/a-py/pap/fixtures/pap-v0.1/F79-claim-inverse-kind-mismatch"
   },
   "policy": {
     "id": "policy-acme-unsigned-2026-11",
     "digest": "sha256:fa541b45599ed0e034da4faa42ea47ffc64377a7c336b97a83f1fae38f1d860f",
     "state": "FRESH",
-    "path": "/workspace/contract-builder-independent-py-p2b/pap/fixtures/pap-v0.1/trust-policy/unsigned-valid.json"
+    "path": "/tmp/a-py/pap/fixtures/pap-v0.1/trust-policy/unsigned-valid.json"
   },
   "evaluatedAt": "2026-11-02T00:00:00Z",
   "identities": {
@@ -38,8 +38,8 @@
     ],
     "normalizedInputDigest": "sha256:fccf755793cf1a1b7982631c201282669924cdcf9d6b171bdff26513fc64d80b",
     "extensionClosureDigest": null,
-    "checkerIdentity": "sha256:71b0e71d946586add8b2e62875a19d44a8a5a78933de26af6e19c8081e99e82e",
-    "verificationRecordIdentity": "sha256:fc7cb16e0ccf971f662033b8f674905dba4c3618b108a4edcfcb9f9ea314032c"
+    "checkerIdentity": "sha256:5caa93b64a6a4e5b0e677d77e30e2a9b1124aa4a2d9a7ae9078f73a3db806ccf",
+    "verificationRecordIdentity": "sha256:226bcc37877ae5d43f1ecb33ef715a5dac3d6d9c2a7d1bed747557f8e3b2281d"
   },
   "dimensions": {
     "integrity": {
@@ -134,7 +134,7 @@
       "checker": {
         "id": "pap.verifier.independent-py",
         "version": "0.1.0",
-        "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650"
+        "implementationDigest": "sha256:3c37bca4df23cd59c8d5b05eb0da922f71ca5d6e4128b9ddd68534cd8eccdece"
       },
       "outcome": "PASS",
       "witnesses": [
@@ -230,7 +230,7 @@
       "checker": {
         "id": "pap.verifier.independent-py",
         "version": "0.1.0",
-        "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650"
+        "implementationDigest": "sha256:3c37bca4df23cd59c8d5b05eb0da922f71ca5d6e4128b9ddd68534cd8eccdece"
       },
       "outcome": "PASS",
       "witnesses": [
@@ -267,7 +267,7 @@
       "checker": {
         "id": "pap.verifier.independent-py",
         "version": "0.1.0",
-        "implementationDigest": "sha256:b2292ccc2c055a26e83416fc9adb5fb1e160dcefed8809e564415b8d5abad650"
+        "implementationDigest": "sha256:3c37bca4df23cd59c8d5b05eb0da922f71ca5d6e4128b9ddd68534cd8eccdece"
       },
       "outcome": "FAIL",
       "witnesses": [
