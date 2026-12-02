@@ -309,11 +309,21 @@ class Verifier:
         if source_fail:
             sources_integrity = "FAIL"
 
-        # If integrity_package FAIL due claim/manifest, artifacts NOT_EVALUATED?
-        if integrity_package != "PASS":
+        # F04/F71 repair: `integrity.artifacts` and `sources.integrity` are NOT degraded
+        # just because `integrity.package` is FAIL. RFC 7.3: artifacts is NOT_EVALUATED
+        # only when "no artifact declaration is usable - the manifest failed parsing,
+        # schema or cross-field validation, so payloads are not read - or a resource
+        # limit stopped reading". A claim-level failure (an input digest blames the
+        # claim cross-field rule) leaves the manifest parsed and the payloads readable,
+        # so the artifact and source verdicts stand on their own. The reference reports
+        # integrity.artifacts = PASS, dims evaluated 3, coverage.full = true on F04.
+        # "Manifest unusable" is narrower than "package integrity FAIL": RFC 7.3 ties the
+        # degradation to the manifest failing to parse or validate, not to a claim-level
+        # defect. _integrity_package_status already reports that case as FAIL above.
+        manifest_unusable = pkg.manifest is None or bool(pkg.manifest_error)
+        if manifest_unusable:
             if integrity_artifacts != "FAIL":
                 integrity_artifacts = "NOT_EVALUATED"
-            # sources integrity maybe NOT_EVALUATED? RFC: NOT_EVALUATED if no source integrity could be checked. If manifest invalid, yes.
             if sources_integrity not in ("FAIL", "UNAVAILABLE"):
                 sources_integrity = "NOT_EVALUATED"
 
